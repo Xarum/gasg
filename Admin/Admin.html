@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../Styles/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <Header>
+        <a href="../LandingPage/LandingPage.html"><img class="bestGameIcon" src="../Group 2.svg"></a>
+        <input type="text" class="navBar__Search" placeholder="Поиск 🔍">
+        <div class="navBar">
+            <a href="../Catalog/Catalog.html">
+                <div class="navBar__Item">Каталог</div>
+            </a>
+            <a href="../Profile/Profile.html">
+                <div class="navBar__Item">Профиль</div>
+            </a>
+            <a href="../Auth/Auth.html">
+                <div class="navBar__Item">Войти</div>
+            </a>
+        </div>
+        <img class="hiddenImg" src="../burger.png">
+    </Header>
+    <div class="Title">Панель администратора</div>
+    <div class="subTitle">Здравствуйте, help</div>
+    <main>
+        <div class="authDiv">
+            <img class="bestGameIcon" src="../White.svg">
+            <div class="authDiv__Title">Добавить новую игру</div>
+            <form>
+                <div class="formInputsDiv">
+                    <input type="text" placeholder="Название" required>
+                    <select required>
+                        <option selected disabled>Выберите жанр игры</option>
+                        <option>Шутер</option>
+                        <option>MOBA</option>
+                        <option>Песочница</option>
+                    </select>
+                    <input type="text" placeholder="Компания-разработчик" required>
+                    <textarea placeholder="Описание" required></textarea>
+                    <input type="number" placeholder="Стоимость" required>
+                    <button class="addImg">Загрузить изображение <img src="image 55.svg"></button>
+                </div>
+                <button class="submit">Добавить</button>
+            </form>
+        </div>
+    </main>
+    <script src="../Scripts/script.js"></script>
+</body>
+
+</html>
